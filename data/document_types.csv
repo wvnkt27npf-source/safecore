@@ -1,0 +1,11 @@
+id,name,description,course_ids,is_required,status,created_at
+dt1,"Aadhar Card","Government issued identity card (12-digit Aadhar number)","[""c1"",""c2"",""c3""]",true,active,"2025-01-01 10:00:00"
+dt2,"PAN Card","Permanent Account Number card issued by Income Tax Department","[""c1"",""c3""]",true,active,"2025-01-01 10:00:00"
+dt3,"10th Marksheet","Secondary school (10th class) marksheet / certificate","[""c1"",""c3""]",true,active,"2025-01-01 10:00:00"
+dt4,"12th Marksheet","Higher secondary (12th class) marksheet / certificate","[""c2""]",true,active,"2025-01-01 10:00:00"
+dt5,"Graduation Certificate","Degree or diploma certificate from college / university","[""c2""]",true,active,"2025-01-01 10:00:00"
+dt6,"Passport Size Photo","Recent passport size photograph (white background)",[],true,active,"2025-01-01 10:00:00"
+dt7,"Medical Fitness Certificate","Medical fitness certificate from registered doctor",[],true,active,"2025-01-01 10:00:00"
+dt8,"Experience Certificate","Work experience certificate from previous employer",[],true,active,"2025-01-01 10:00:00"
+dt9,"Safety Training Certificate","Any previous safety training or certification",[],true,active,"2025-01-01 10:00:00"
+dt10,"Driving License","Valid driving license issued by RTO",[],true,active,"2025-01-01 10:00:00"

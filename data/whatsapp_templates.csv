@@ -1,0 +1,2 @@
+id,name,content,variables,is_active,created_at
+wt83556f90,Welcome,"Welcome {name} to SafeCore!",{name},true,"2026-02-21 18:00:02"

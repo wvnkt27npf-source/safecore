@@ -1,0 +1,36 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+
+<FilesMatch "\.(md|toml|lock|nix|ini|csv)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+<Files ".replit">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<Files ".gitignore">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+<IfModule mod_mime.c>
+    AddType audio/mpeg .mp3
+    AddType audio/ogg .ogg
+    AddType audio/wav .wav
+    AddType video/mp4 .mp4
+    AddType video/webm .webm
+</IfModule>
+
+<IfModule mod_headers.c>
+    Header set X-Content-Type-Options "nosniff"
+    Header set X-Frame-Options "SAMEORIGIN"
+    <FilesMatch "\.(mp3|ogg|wav|mp4|webm)$">
+        Header unset X-Frame-Options
+    </FilesMatch>
+</IfModule>

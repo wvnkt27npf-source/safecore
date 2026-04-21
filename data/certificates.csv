@@ -1,0 +1,18 @@
+id,user_id,course_id,certificate_number,issued_at,is_valid,pdf_url,created_at,cert_category,validity_years,valid_until,has_id_card
+fd9de4b8,student_user,c1,001/25-26,"2026-02-21 18:00:38",false,,"2026-02-21 18:00:38",academic,0,,true
+f56a0280,student_user,c2,002/25-26,"2026-02-21 18:23:39",true,,"2026-02-21 18:23:39",academic,0,,true
+mc_01,student_user,c3,003/25-26,"2025-06-15 10:00:00",true,,"2025-06-15 10:00:00",elearning,0,,false
+mc_02,student_user,c_rigger,004/25-26,"2025-05-01 10:00:00",true,,"2025-05-01 10:00:00",trade_validation,1,"2026-05-01 10:00:00",true
+mc_03,student_user,c_rigsup,005/25-26,"2025-08-01 10:00:00",true,,"2025-08-01 10:00:00",competency_building,3,"2028-08-01 10:00:00",true
+mc_04,student_user,c_scaff,006/24-25,"2024-06-01 10:00:00",true,,"2024-06-01 10:00:00",trade_validation,1,"2025-06-01 10:00:00",true
+mc_05,student_user,c_scfinsp,007/25-26,"2025-10-01 10:00:00",true,,"2025-10-01 10:00:00",competency_building,3,"2028-10-01 10:00:00",true
+mc_06,student_user,c_crane,008/25-26,"2025-11-01 10:00:00",true,,"2025-11-01 10:00:00",trade_validation,1,"2026-11-01 10:00:00",true
+mc_07,student_user,c5,009/25-26,"2026-03-01 10:00:00",true,,"2026-03-01 10:00:00",elearning,0,,true
+mc_08,stu2,c1,010/25-26,"2025-04-15 10:00:00",true,,"2025-04-15 10:00:00",academic,0,,false
+mc_09,stu2,c_rigger,011/25-26,"2025-06-01 10:00:00",true,,"2025-06-01 10:00:00",trade_validation,1,"2026-06-01 10:00:00",true
+mc_10,stu2,c_rigsup,012/25-26,"2025-09-01 10:00:00",true,,"2025-09-01 10:00:00",competency_building,3,"2028-09-01 10:00:00",true
+mc_11,stu2,c5,013/25-26,"2025-07-01 10:00:00",true,,"2025-07-01 10:00:00",elearning,0,,false
+mc_12,stu3,c_scaff,014/25-26,"2025-07-15 10:00:00",true,,"2025-07-15 10:00:00",trade_validation,1,"2026-07-15 10:00:00",true
+mc_13,stu3,c_scfinsp,015/25-26,"2025-11-01 10:00:00",true,,"2025-11-01 10:00:00",competency_building,3,"2028-11-01 10:00:00",true
+mc_14,stu3,c3,016/25-26,"2025-06-01 10:00:00",true,,"2025-06-01 10:00:00",elearning,0,,false
+mc_15,stu3,c_crane,017/25-26,"2025-12-01 10:00:00",true,,"2025-12-01 10:00:00",trade_validation,1,"2026-12-01 10:00:00",true

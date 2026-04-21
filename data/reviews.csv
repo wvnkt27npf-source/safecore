@@ -1,0 +1,5 @@
+id,course_id,user_id,rating,review_text,status,created_at
+89710931,c4,student_user,5,"Excellent course! The electrical safety module was very detailed and practical. I secured my certification with top marks.",approved,"2026-03-06 17:38:43"
+rev7a2b3c1,c1,student_user,5,"The Industrial Safety Management course transformed my career. Highly professional faculty and well-structured content.",approved,"2026-03-15 09:22:11"
+rev8d4e5f2,c2,student_user,4,"Fire Safety Diploma gave me a solid foundation. The practical sessions were the highlight. Would recommend to anyone in the field.",approved,"2026-03-20 14:45:30"
+rev9f6g7h3,c3,student_user,5,"Construction Safety course is very comprehensive. The risk assessment frameworks taught here are directly applicable on-site.",approved,"2026-04-01 11:10:05"

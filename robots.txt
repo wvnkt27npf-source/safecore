@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /student/
+Disallow: /instructor/
+Disallow: /api/
+Disallow: /auth/
+Disallow: /data/
+Disallow: /uploads/ppt_data/
+Disallow: /uploads/ppt_audio/
+
+Sitemap: /sitemap.xml

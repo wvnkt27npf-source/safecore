@@ -1,0 +1,21 @@
+{
+    "type": "video_builder",
+    "slides": [
+        {
+            "slide": 1,
+            "title": "1.\tIntroduction to Health, Safety & Environment",
+            "description": "<p><span style=\"color: windowtext;\">The word 'safety' entered the English language in the fourteenth century. It is derived from Latin salvus, meaning uninjured, in good health, safe.<\/span><\/p><p>Early in nineteenth century DuPont experienced many accidents and explosions in its gunpowder and chemical plants because safety rules and technology were not fully developed at that time. Learning from these incidents, the company introduced safety training, accident investigation, and protective equipment. Later, DuPont Company created separate safety departments and made safety a core part of its management policy, and become First Company of world to treat safety as a core business system<\/p>",
+            "is_visible": true,
+            "show_title": true,
+            "show_desc": true,
+            "show_bullets": true,
+            "show_narration": true,
+            "show_title_narration": true,
+            "show_bullets_narration": true,
+            "bg_color": "#141e5a",
+            "text": "1.\tIntroduction to Health, Safety & Environment\n<p><span style=\"color: windowtext;\">The word 'safety' entered the English language in the fourteenth century. It is derived from Latin salvus, meaning uninjured, in good health, safe.<\/span><\/p><p>Early in nineteenth century DuPont experienced many accidents and explosions in its gunpowder and chemical plants because safety rules and technology were not fully developed at that time. Learning from these incidents, the company introduced safety training, accident investigation, and protective equipment. Later, DuPont Company created separate safety departments and made safety a core part of its management policy, and become First Company of world to treat safety as a core business system<\/p>"
+        }
+    ],
+    "created_at": "2026-04-11 06:09:40",
+    "updated_at": "2026-04-11 06:09:40"
+}

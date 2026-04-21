@@ -1,0 +1,244 @@
+id,session_id,role,message,created_at
+cm_b63c8d644f873f30,cs_095f86e350ebea1b,user,hello,"2026-02-28 04:47:31"
+cm_de9f899b2e380e28,cs_095f86e350ebea1b,assistant,"Hello! Welcome to SafeCore Safety Academy. I'm here to help you with information about our courses, certifications, and training programs. What would you like to know?","2026-02-28 04:47:31"
+cm_f8e568936e71de66,cs_095f86e350ebea1b,user,"tell me about courses","2026-02-28 04:47:35"
+cm_6021a0b37a690001,cs_095f86e350ebea1b,assistant,"We offer a wide range of courses including Industrial Safety, Fire Safety, Construction Safety, Electrical Safety, and First Aid. Our courses are available in both Academic Wing (Diploma/PG Diploma) and Vocational Wing (Rigging, Scaffolding, etc.). Visit our Courses page to explore!","2026-02-28 04:47:35"
+cm_43e895764a69935e,cs_f518df15d6837ef9,user,help,"2026-02-28 04:48:23"
+cm_d0cbd5f325c21bcc,cs_f518df15d6837ef9,assistant,"I can help you with:
+- Course information and enrollment
+- Certificate verification
+- Exam preparation
+- Trade validation
+- Contact information
+
+What would you like to know more about?","2026-02-28 04:48:23"
+cm_1193c6033da5adaa,cs_52ea147525cdd597,user,hello,"2026-02-28 06:49:04"
+cm_039c3a05c977b066,cs_52ea147525cdd597,assistant,"Hello! Welcome to SafeCore Safety Academy. I'm here to help you with information about our courses, certifications, and training programs. What would you like to know?","2026-02-28 06:49:04"
+cm_4c874d785a425b90,cs_52ea147525cdd597,user,ceo,"2026-02-28 06:49:21"
+cm_d4772e010b21b6e1,cs_52ea147525cdd597,assistant,"Thank you for your question! SafeCore Safety Academy offers comprehensive industrial safety training. Could you tell me more about what you're looking for?","2026-02-28 06:49:21"
+cm_bcdd6c09e35214d4,cs_52ea147525cdd597,user,"who is ceo","2026-02-28 06:49:32"
+cm_0f6118930785bd13,cs_52ea147525cdd597,assistant,"Thank you for your question! SafeCore Safety Academy offers comprehensive industrial safety training. Could you tell me more about what you're looking for?","2026-02-28 06:49:32"
+cm_4d68de3c45f48c8c,cs_300cd047864015d2,user,"who is ceo","2026-02-28 06:52:01"
+cm_9b329c7508c3b348,cs_300cd047864015d2,assistant,"Welcome to SafeCore Academy! We're dedicated to making workplaces safer through quality education. How can I assist you today?","2026-02-28 06:52:01"
+cm_e67ab95655584b11,cs_b549878ac00f208f,user,"who is ceo","2026-02-28 06:53:59"
+cm_c663abf8fd09fa4d,cs_b549878ac00f208f,assistant,"SafeCore Safety Academy was founded by a team of experienced industrial safety professionals dedicated to making workplaces safer. For detailed information about our leadership team, please visit our About Us page or contact us at info@safecore.academy.","2026-02-28 06:53:59"
+cm_19d94ca9faefa9ed,cs_07a3571b16ed8113,user,"what courses do you offer","2026-02-28 06:53:59"
+cm_19ed02f0b8b5a48e,cs_07a3571b16ed8113,assistant,"We offer a wide range of courses:
+
+📚 Academic Wing:
+- Diploma in Industrial Safety
+- PG Diploma in Industrial Safety
+
+🔧 Vocational Wing:
+- Rigging (3 levels)
+- Scaffolding (3 levels)
+- Crane Operator
+- Gas Cutter
+- Carpenter
+- Electrician
+- Bar Bender
+- Grinder
+
+Visit our Courses page to explore all programs!","2026-02-28 06:53:59"
+cm_033d3ddebc9c6a84,cs_730fce2f01f3b81d,user,"how to enroll","2026-02-28 06:53:59"
+cm_2c9a7a36bf05a19c,cs_730fce2f01f3b81d,assistant,"To enroll in a course:
+1. Browse our Courses page
+2. Select the course you're interested in
+3. Click 'Enroll' and complete payment
+4. Get instant access to all course materials!
+
+Need help choosing? Ask me about any specific course.","2026-02-28 06:53:59"
+cm_c1d499478eb8a1f8,cs_920aee2856d4c3f8,user,bye,"2026-02-28 06:54:20"
+cm_21f94f9b99b6b89f,cs_920aee2856d4c3f8,assistant,"Goodbye! Thank you for chatting with SafeCore Safety Academy. Feel free to come back anytime you have questions. Stay safe! 👋","2026-02-28 06:54:20"
+cm_5ad540c87d90b9f6,cs_03e194174333fd91,user,"what about jobs after course","2026-02-28 06:54:21"
+cm_fa08c3d4ef4fd46b,cs_03e194174333fd91,assistant,"We offer a wide range of courses:
+
+📚 Academic Wing:
+- Diploma in Industrial Safety
+- PG Diploma in Industrial Safety
+
+🔧 Vocational Wing:
+- Rigging (3 levels)
+- Scaffolding (3 levels)
+- Crane Operator
+- Gas Cutter
+- Carpenter
+- Electrician
+- Bar Bender
+- Grinder
+
+Visit our Courses page to explore all programs!","2026-02-28 06:54:21"
+cm_eadfcb2aa1c27ebf,cs_52ea147525cdd597,user,hello,"2026-02-28 06:54:55"
+cm_c917c477fd504599,cs_52ea147525cdd597,assistant,"Hello! Welcome to SafeCore Safety Academy. I'm here to help you with information about our courses, certifications, and training programs. What would you like to know?","2026-02-28 06:54:55"
+cm_4610035b483296f5,cs_52ea147525cdd597,user,"whp is ceo","2026-02-28 06:55:03"
+cm_a3ca33cd5a729ab4,cs_52ea147525cdd597,assistant,"That's a great question! I'm best at helping with SafeCore Academy's courses, certifications, and training programs. Could you ask about one of those topics?","2026-02-28 06:55:03"
+cm_7af8f6fbc3ba5da6,cs_52ea147525cdd597,user,certifications,"2026-02-28 06:55:35"
+cm_8103099df0d1e3af,cs_52ea147525cdd597,assistant,"Upon successful completion of our courses and exams, you'll receive a QR-verifiable digital certificate. Our certificates are recognized by industry bodies. You can verify any certificate on our Certificate Verification page.","2026-02-28 06:55:35"
+cm_35c30e20d16a65f4,cs_0ba8b42103dbee0c,user,"How are you","2026-02-28 07:05:22"
+cm_99a8c3345f41aa4f,cs_0ba8b42103dbee0c,assistant,"Thanks for reaching out! I specialize in SafeCore Safety Academy information. Ask me about courses, exams, certificates, pricing, or anything safety-related!","2026-02-28 07:05:22"
+cm_ea1ff5132524dcf8,cs_24521e8d0247d5d7,user,"hello how are you","2026-02-28 12:03:40"
+cm_402bd5b7f8eeecae,cs_24521e8d0247d5d7,assistant,"Hello! Welcome to SafeCore Safety Academy. I'm here to help you with information about our courses, certifications, and training programs. What would you like to know?","2026-02-28 12:03:40"
+cm_d76ff1cae79fd4b1,cs_24521e8d0247d5d7,user,"Kyon Hindi mein baat kar sakti ho","2026-02-28 12:03:59"
+cm_2b42b136586fa87e,cs_24521e8d0247d5d7,assistant,"Our platform supports 20+ languages including Hindi, English, Bengali, Tamil, Telugu, Marathi, Gujarati, and many more! You can change the language using the selector at the top of this chat or from the website header.","2026-02-28 12:03:59"
+cm_a7d5e6ed3c50d5f7,cs_24521e8d0247d5d7,user,"kya Ham Hindi mein baat kar sakte hain abhi","2026-02-28 12:04:25"
+cm_f36fbaa5d4692d5f,cs_24521e8d0247d5d7,assistant,"Our platform supports 20+ languages including Hindi, English, Bengali, Tamil, Telugu, Marathi, Gujarati, and many more! You can change the language using the selector at the top of this chat or from the website header.","2026-02-28 12:04:25"
+cm_6b30b55eca159a1a,cs_24521e8d0247d5d7,user,"कौन-कौन se course hai aapke pass","2026-02-28 12:04:36"
+cm_9439ee935b860948,cs_24521e8d0247d5d7,assistant,"We offer a wide range of courses:
+
+📚 Academic Wing:
+- Diploma in Industrial Safety
+- PG Diploma in Industrial Safety
+
+🔧 Vocational Wing:
+- Rigging (3 levels)
+- Scaffolding (3 levels)
+- Crane Operator
+- Gas Cutter
+- Carpenter
+- Electrician
+- Bar Bender
+- Grinder
+
+Visit our Courses page to explore all programs!","2026-02-28 12:04:36"
+cm_334d88d07ce159d4,cs_24521e8d0247d5d7,user,"can you share an link with us","2026-02-28 12:05:18"
+cm_bf6f6a53c3913d94,cs_24521e8d0247d5d7,assistant,"That's a great question! I'm best at helping with SafeCore Academy's courses, certifications, and training programs. Could you ask about one of those topics?","2026-02-28 12:05:18"
+cm_9bee57e825ed44bd,cs_24521e8d0247d5d7,user,"who is the owner of safe for Academy","2026-02-28 12:05:39"
+cm_a024b91636ce6b6b,cs_24521e8d0247d5d7,assistant,"Thanks for reaching out! I specialize in SafeCore Safety Academy information. Ask me about courses, exams, certificates, pricing, or anything safety-related!","2026-02-28 12:05:39"
+cm_f25f6a1a95ef610a,cs_24521e8d0247d5d7,user,"what is the exam currently","2026-02-28 12:05:55"
+cm_de14524f9d7e319a,cs_24521e8d0247d5d7,assistant,"Our exams are timed MCQ-based assessments with auto-grading. Key features:
+- Multiple choice questions from our question bank
+- Timed examinations
+- Instant results and auto-grading
+- Certificate generated automatically on passing
+
+Practice well and you'll do great!","2026-02-28 12:05:55"
+cm_9b6b85cc891a9971,cs_24521e8d0247d5d7,user,"Who is ceo","2026-02-28 12:06:34"
+cm_d7d7f720348e5d0c,cs_24521e8d0247d5d7,assistant,"SafeCore Safety Academy was founded by a team of experienced industrial safety professionals dedicated to making workplaces safer. For detailed information about our leadership team, please visit our About Us page or contact us at info@safecore.academy.","2026-02-28 12:06:34"
+cm_8c37d445931953a0,cs_97738cdfb1a99bb2,user,"kya Ham Hindi mein baat kar sakte hain","2026-02-28 17:05:28"
+cm_e6b9b4a9087f737c,cs_97738cdfb1a99bb2,assistant,"Yes, I can chat in multiple languages! Select your preferred language from the dropdown at the top of this chat. We support 20+ languages including Hindi, English, Bengali, Tamil, Telugu, Marathi, and more.","2026-02-28 17:05:28"
+cm_9e93a70fb9a989f0,cs_7c33fc37f67e33cc,user,"aapke pass kaunsa course hai","2026-02-28 17:05:28"
+cm_bc87e21d7bed0076,cs_7c33fc37f67e33cc,assistant,"हम कई तरह के courses offer करते हैं:
+
+📚 Academic Wing:
+- Diploma in Industrial Safety
+- PG Diploma in Industrial Safety
+
+🔧 Vocational Wing:
+- Rigging (3 levels)
+- Scaffolding (3 levels)
+- Crane Operator, Gas Cutter, Carpenter
+- Electrician, Bar Bender, Grinder
+
+👉 सभी courses देखें: /courses","2026-02-28 17:05:28"
+cm_33a429441ff488e1,cs_4ae9404e56963477,user,"can you share a link with us","2026-02-28 17:05:28"
+cm_03c5af50b66a2a9a,cs_4ae9404e56963477,assistant,"Here are our main pages:
+
+📚 Courses: /courses
+📖 About Us: /about
+🎓 E-Learning: /e-learning
+🔧 Trade Validation: /trade-validation
+📜 Certificate Verification: /certificate-verification
+
+Ask me about any specific page!","2026-02-28 17:05:28"
+cm_b907830f26af851f,cs_c58139b1eecfc4af,user,"Who is ceo","2026-02-28 17:05:28"
+cm_85312ed2ec7bb3a2,cs_c58139b1eecfc4af,assistant,"SafeCore Safety Academy was founded by a team of experienced industrial safety professionals dedicated to making workplaces safer. For details about our leadership team, visit our About Us page.
+
+👉 About Us: /about","2026-02-28 17:05:28"
+cm_5b325267e60c814b,cs_07f892f4acb8af8c,user,"tell me something random","2026-02-28 17:05:28"
+cm_3458548ecb71f659,cs_07f892f4acb8af8c,assistant,"Great question! I specialize in helping with SafeCore Academy's courses, certifications, and training programs. Would you like to know about any of these?","2026-02-28 17:05:28"
+cm_6874a2427d230094,cs_6ef9196bfae895e6,user,"hello kaise ho","2026-02-28 17:05:39"
+cm_476b4a98e2f2922e,cs_6ef9196bfae895e6,assistant,"नमस्ते! SafeCore Safety Academy में आपका स्वागत है। मैं आपकी courses, certifications और training programs से जुड़ी जानकारी में मदद कर सकता हूँ। आप क्या जानना चाहेंगे?","2026-02-28 17:05:39"
+cm_6862ea1c8b51c151,cs_51c478592eabc784,user,"kuch batao","2026-02-28 17:05:39"
+cm_bbd3f750013e5602,cs_51c478592eabc784,assistant,"अच्छा सवाल! मैं SafeCore Academy के courses, certifications और training programs में मदद कर सकता हूँ। इनमें से कुछ पूछें?","2026-02-28 17:05:39"
+cm_597733088ca8a10e,cs_d9110c639bad0e81,user,"link bhejo","2026-02-28 17:05:40"
+cm_4f21ad72c8360fb8,cs_d9110c639bad0e81,assistant,"यहाँ हमारे main pages के links हैं:
+
+📚 Courses: /courses
+📖 About Us: /about
+🎓 E-Learning: /e-learning
+🔧 Trade Validation: /trade-validation
+📜 Certificate Verification: /certificate-verification
+📞 Contact: /about
+
+किसी specific page के बारे में पूछें!","2026-02-28 17:05:40"
+cm_5f76143b87ee02d5,cs_301c4e27abc089ff,user,"hello how are you","2026-03-06 07:44:30"
+cm_512b1dd8235abaa7,cs_301c4e27abc089ff,assistant,"Hello! Welcome to SafeCore Safety Academy. I'm here to help you with courses, certifications, and training programs. What would you like to know?","2026-03-06 07:44:30"
+cm_c04754ebbcb682c7,cs_39242620a6ec68cc,user,"tell me about your website","2026-03-06 07:58:40"
+cm_9d0af29f23eab854,cs_39242620a6ec68cc,assistant,"SafeCore Academy website features:
+
+🎓 E-Learning Platform — Video lessons, PPT presentations, study materials
+📝 Online Exams — MCQ-based auto-graded examinations
+📜 Digital Certificates — QR-verifiable certificates
+🔧 Trade Validation — Trade-specific competency assessments
+📸 Photo Gallery — Site visits and training photos
+🤖 AI Chat Assistant — 24/7 instant help (that's me!)
+🌍 Multi-language Support — 20+ languages
+🔊 Voice Support — AI-powered text-to-speech in all languages
+📱 Mobile Friendly — Responsive design for all devices
+💳 Online Payment — Secure payment gateway
+
+👉 Visit: course.degitalservice.com","2026-03-06 07:58:40"
+cm_74606f109dfc1e5c,cs_9ba0fc3953aa494b,user,"what courses do you offer","2026-03-06 07:58:41"
+cm_5132a0a87ccf7613,cs_9ba0fc3953aa494b,assistant,"We offer a comprehensive range of professional safety courses:
+
+📚 Academic Wing:
+• Diploma in Industrial Safety Management
+• PG Diploma in Industrial Safety Management
+
+🔧 Vocational Wing:
+• Rigger / Rigging Supervisor / Rigging Foreman
+• Scaffolder / Scaffolding Supervisor / Scaffolding Inspector
+• Authorized Gas Tester
+• BBS (Behavior Based Safety)
+• PTW (Permit to Work)
+• Chemical Handling & Material Handling
+• Fire Fighting & Fire Safety
+
+All courses are available in both Online and Offline modes. Each course includes video lessons, study materials, practical training, and certification.
+
+👉 Browse all courses: /courses
+👉 Start E-Learning: /e-learning","2026-03-06 07:58:41"
+cm_01ff811dd485a754,cs_dd8f060e59d55cf9,user,"diploma course ke baare me batao","2026-03-06 07:58:43"
+cm_64349023dcc2b556,cs_dd8f060e59d55cf9,assistant,"Diploma in Industrial Safety Management:
+
+📋 Duration: 6-12 months
+📖 Mode: Online + Offline
+📜 Certificate: Government Recognized
+
+इस course में आप सीखेंगे:
+• Industrial Safety fundamentals
+• Hazard identification & risk assessment
+• Fire safety & emergency response
+• Legal requirements & compliance
+• Workplace safety management
+• Practical site training
+
+👉 Enroll करें: /courses","2026-03-06 07:58:43"
+cm_4fac9eb110f16413,cs_704a396fe9cb1c88,user,hello,"2026-03-06 08:00:24"
+cm_7b578ba3b8a36b7d,cs_704a396fe9cb1c88,assistant,"Hello! Welcome to SafeCore Academy! 👋
+
+I'm your AI Assistant. I can help you with:
+
+📚 Courses & Programs
+📝 Admission & Enrollment
+📜 Certificates & Verification
+💰 Fees & Payment
+🔧 Trade Validation
+🎓 Career & Placement
+📞 Contact & Support
+
+What would you like to know?","2026-03-06 08:00:24"
+cm_be85577f4480b257,cs_d9e6e38620aa73d0,user,hello,"2026-03-13 13:13:06"
+cm_1147089e8d73dfb3,cs_d9e6e38620aa73d0,assistant,"Hello! Welcome to SafeCore Academy.
+
+I can help you with:
+• Courses and Programs
+• Admission and Enrollment
+• Certificates
+• Fees and Payment
+• Trade Validation
+• Contact Information
+
+What would you like to know?","2026-03-13 13:13:06"
+cm_da62ed31496552b3,cs_e4ea2c2515b266ab,user,"what is the weather today","2026-03-13 13:17:53"
+cm_5ab01a9b5a673a57,cs_e4ea2c2515b266ab,assistant,"I couldn't find an answer for that. I can only help with SafeCore Academy-related topics — courses, enrollment, certificates, fees, trade validation, and career guidance. Try one of the topics below!","2026-03-13 13:17:53"

@@ -1,0 +1,5 @@
+id,name,name_hi,icon,color,display_order,is_active,created_at
+tc_001,Rigging,रिगिंग,fa-link,#1565c0,1,true,2025-01-15 10:00:00
+tc_002,Scaffolding,स्कैफोल्डिंग,fa-layer-group,#2e7d32,2,true,2025-01-15 10:00:00
+tc_003,Crane Operations,क्रेन संचालन,fa-truck-loading,#e65100,3,true,2025-01-15 10:00:00
+tc_004,Other Trades,अन्य ट्रेड,fa-tools,#6a1b9a,4,true,2025-01-15 10:00:00

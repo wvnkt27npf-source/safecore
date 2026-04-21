@@ -1,0 +1,23 @@
+{
+    "type": "video_builder",
+    "slides": [
+        {
+            "slide": 1,
+            "title": "Introduction to Health, Safety & Environment",
+            "description": "<p>The word 'safety' entered the English language in the fourteenth century. It is derived from Latin salvus, meaning uninjured, in good health, safe.<\/p><ol><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"><\/span>good health, safe.<\/li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"><\/span>good health, safe.<\/li><li data-list=\"ordered\"><span class=\"ql-ui\" contenteditable=\"false\"><\/span>good health, safe.<\/li><\/ol><p>Early in nineteenth century DuPont experienced many accidents and explosions in its gunpowder and chemical plants because safety rules and technology were not fully developed at that time.<\/p>",
+            "is_visible": true,
+            "show_title": true,
+            "show_desc": true,
+            "show_bullets": true,
+            "show_narration": true,
+            "show_title_narration": true,
+            "show_bullets_narration": true,
+            "bg_color": "#141e5a",
+            "title_color": "#ffffff",
+            "bullet_color": "#ffffff",
+            "text": "Introduction to Health, Safety & Environment\nThe word 'safety' entered the English language in the fourteenth century. It is derived from Latin salvus, meaning uninjured, in good health, safe.good health, safe.good health, safe.good health, safe.Early in nineteenth century DuPont experienced many accidents and explosions in its gunpowder and chemical plants because safety rules and technology were not fully developed at that time."
+        }
+    ],
+    "created_at": "2026-04-21 12:24:32",
+    "updated_at": "2026-04-21 12:24:32"
+}

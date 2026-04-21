@@ -1,0 +1,2 @@
+student_id,document_type_id,file_path,file_name,status,admin_remarks,reviewed_at,reviewed_by,uploaded_at,id,created_at
+student_user,dt1,/uploads/documents/92dab509.png,logo_4.png,verified,,"2026-03-06 12:22:37",admin_user,"2026-03-06 12:22:01",41ebcbfe,"2026-03-06 12:22:01"

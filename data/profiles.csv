@@ -1,0 +1,21 @@
+id,user_id,name,email,mobile,password_hash,avatar_url,language_preference,is_approved,aadhar_number,documents,created_at,father_name,registration_number
+p1,admin_user,Admin,info@safecoresafetyacademy.com,8756895567,$2y$10$afIwn2T9ipHAfPe.tAjsiOA9vuJe2CMRYQMLGWdIqXOAlJM/qWn9O,/uploads/avatars/7837fa41.webp,en,true,,[],"2024-01-01 10:00:00",,
+p2,student_user,"Dhiraj Kumar Pandey",student@safecore.academy,9876543211,$2y$10$jlmxDUJ06CrFn7Pf/ySLKO8aXxuyaHyseXGbsZi785U8UYvS3a4Cu,/uploads/avatars/606f204a.webp,en,true,123456789012,"[""\/uploads\/documents\/695fd772.png"",""\/uploads\/documents\/cfd0ed3b.png""]","2024-01-02 10:00:00","Mohan Pandey",D0001
+p3,inst1,"Ajit Kumar",info@safecoresafetyacademy.com,7568675235,$2y$10$Hni0L8SZWKXuKltsrwn26eYnjIPlnbGbvrgfdtpbAe40yiQgJ5DMm,/uploads/avatars/e5928bcd.jpg,en,true,,[],"2024-01-02 10:00:00",,
+p4,inst2,"Munna Kumar",m.kumarhse@gmail.com,8789292064,$2y$10$Hni0L8SZWKXuKltsrwn26eYnjIPlnbGbvrgfdtpbAe40yiQgJ5DMm,/uploads/avatars/493b2eae.jpeg,en,true,,[],"2024-01-02 10:00:00",,
+p5,stu2,"Rahul Sharma",rahul.sharma@email.com,9876543214,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,hi,true,123456789012,[],"2024-02-15 09:30:00","Ram Sharma",D0002
+p6,stu3,"Priya Verma",priya.verma@email.com,9876543215,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,en,true,234567890123,[],"2024-03-01 11:00:00","Suresh Verma",D0003
+p7,stu4,"Amit Patel",amit.patel@email.com,9876543216,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,hi,true,345678901234,[],"2024-03-20 14:15:00","Vijay Patel",D0004
+p8,stu5,"Sunita Devi",sunita.devi@email.com,9876543217,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,hi,true,456789012345,[],"2024-04-05 10:00:00","Ramesh Kumar",D0005
+p9,stu6,"Mohammed Khan",mohammed.khan@email.com,9876543218,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,en,true,567890123456,[],"2024-04-20 16:30:00","Aslam Khan",D0006
+p10,stu7,"Deepak Kumar",deepak.kumar@email.com,9876543219,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,hi,true,678901234567,[],"2024-05-10 08:45:00","Rajesh Kumar",D0007
+p11,stu8,"Anjali Singh",anjali.singh@email.com,9876543220,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,en,true,789012345678,[],"2024-05-25 13:00:00","Manoj Singh",D0008
+p12,stu9,"Vikash Yadav",vikash.yadav@email.com,9876543221,$2y$10$F7bevbsPQoGUJAo1GWCB0euHzWT4WxijrqGFmnIRKxrfKJI/5b8sG,,hi,true,890123456789,[],"2024-06-12 09:00:00","Santosh Yadav",D0009
+31405a8e,c8d0b529,"Rahul Jat",rahulhaled1545@gmail.com,9351545935,$2y$10$PNEhKx3Ay1h5MFv91S4dV.oCeDLsGYglxo1ZVTY22Uql0TXBjSxay,,en,true,,[],"2026-04-02 10:53:16","Jagdish Jat",
+27e943d1,48334b18,"Rahul Jat",rahulhaled15@gmail.com,9351545935,$2y$10$j6QHiju2xk9YlT9YJhHqVekVoP73AFg3dr3FBoxFphugQjSUt5Qaq,,en,true,,[],"2026-04-02 10:54:19","Jagdish Jat",
+f3423396,9713b2a5,"Rahul Jat",rahulhaled151@gmail.com,9351545935,$2y$10$IkJDkDYkblLhgyjOpr.I.u3vBxKGCKpXbd9e8NfJBNs7YjGS.olOi,,en,true,,[],"2026-04-02 11:05:26","Jagdish Jat",
+bd38d80c,6fc5c74a,"Test User",testuser123@example.com,9876543210,$2y$10$vTUvLHbDWUDAyi2RQapZF.gIAgZtWDlw2/snJffre7lXduwTg2CUO,,en,true,,[],"2026-04-02 11:18:19",,
+cecd2945,9cc3f17e,"Shankar Kumar",shankar@test.com,9876543210,$2y$10$tx4mvm2dvviEeRaOvND0.uqQ8QP49rJr8lCa9j7YDay5rmvqZcmDW,,en,true,,[],"2026-04-02 11:19:48","Ram Kumar",
+fc94d05e,f7bf07b3,"New Student",newstudent_24076@test.com,9876543210,$2y$10$HRCkOA8I5AZydUqEKIiQGu22CJbsgDsU6JYwtFuxQ/YGjmdVHawUG,,en,true,,[],"2026-04-02 11:22:38","Dad Name",
+bb671874,0f3873c0,"Vipul Chand Yadav",vy3605780@gmail.com,8853375982,$2y$10$TVkvChxtVpFsJXeUQiRD.uIXDCYfLagQ0oDLQKFu42GygsdN0/e0q,/uploads/avatars/1be44584.jpeg,en,true,999279440081,[],"2026-04-10 07:11:41","Mr. Om Prakash Yadav",
+8e435d03,60555000,"Ajeet Yadav",yadavajeet79750@gmail.com,7607407936,$2y$10$eohb4Bdj02q8nmaaPxB6Pu57M1SHe.JZ0UvyxqExxlQbCrarfaCD6,/uploads/avatars/fea1a8ce.jpeg,en,true,232583607350,[],"2026-04-10 07:59:15","Mr. Jamwant Yadav",

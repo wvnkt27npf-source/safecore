@@ -1,0 +1,5 @@
+id,code,description,discount_type,discount_value,applies_to,course_ids,min_amount,max_uses,used_count,is_active,valid_from,valid_until,created_at
+cp1,SAFETY20,"20% off on all courses",percentage,20,all,,0,0,0,true,2024-01-01,2027-12-31,"2024-01-01 10:00:00"
+cp2,FIRE500,"₹500 off on Fire Safety Diploma",fixed,500,specific,c2,0,0,0,true,2024-01-01,2027-12-31,"2024-01-05 10:00:00"
+cp3,WELCOME10,"10% off for new students on all courses",percentage,10,all,,0,5,0,true,2024-01-01,2027-12-31,"2024-02-01 10:00:00"
+1db8e86c,SAVE5,"₹5000 off on Diploma in industrial Safety",fixed,5000,specific,c1,0,10,2,true,,,"2026-04-10 07:26:18"

@@ -1,0 +1,35 @@
+{
+    "type": "video_builder",
+    "slides": [
+        {
+            "slide": 1,
+            "title": "Introduction to Health, Safety & Environment 2",
+            "description": "<p><span style=\"color: rgb(255, 255, 255);\">The word 'safety' entered the English language in the fourteenth century.It is derived from Latin salvus, meaning uninjured, in good health, safe.<\/span><\/p><p><span style=\"color: rgb(255, 255, 255);\">Early in nineteenth century DuPont experienced many accidents and explosions in its gunpowder and chemical plants because safety rules and technology were not fully developed at that time. Learning from these incidents, the company introduced safety training, accident investigation,  and protective equipment. Lat<span class=\"ql-cursor\">﻿﻿﻿﻿﻿<\/span>er, DuPont Company created separate safety departments and made safety a core part of its management policy, and become First Company of world to treat safety as a core business system<\/span><\/p><p><br><\/p>",
+            "is_visible": true,
+            "show_title": true,
+            "show_desc": true,
+            "show_bullets": true,
+            "show_narration": true,
+            "show_title_narration": true,
+            "show_bullets_narration": true,
+            "bg_color": "#0f0f10",
+            "text": "Introduction to Health, Safety & Environment 2\n<p><span style=\"color: rgb(255, 255, 255);\">The word 'safety' entered the English language in the fourteenth century.It is derived from Latin salvus, meaning uninjured, in good health, safe.<\/span><\/p><p><span style=\"color: rgb(255, 255, 255);\">Early in nineteenth century DuPont experienced many accidents and explosions in its gunpowder and chemical plants because safety rules and technology were not fully developed at that time. Learning from these incidents, the company introduced safety training, accident investigation,  and protective equipment. Lat<span class=\"ql-cursor\">﻿﻿﻿﻿﻿<\/span>er, DuPont Company created separate safety departments and made safety a core part of its management policy, and become First Company of world to treat safety as a core business system<\/span><\/p><p><br><\/p>"
+        },
+        {
+            "slide": 2,
+            "title": "Introduction to Health, Safety & Environment",
+            "description": "<p><strong style=\"color: rgb(255, 255, 255);\">Health: <\/strong><span style=\"color: rgb(255, 255, 255);\">‘Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity’<\/span><\/p><p><strong style=\"color: rgb(255, 255, 255);\">Safety:<\/strong><span style=\"color: rgb(255, 255, 255);\"> Safety is the state of being protected from harm, or other danger. Safety can also refer to the control of recognized hazards in order to achieve an acceptable level of risk. Or<\/span><\/p><p><span style=\"color: rgb(255, 255, 255);\">Safety is a control of recognized hazards to attain an acceptable level of risk.<\/span><\/p><p><strong style=\"color: rgb(255, 255, 255);\">Environment:<\/strong><span style=\"color: rgb(255, 255, 255);\"> the sum total of all living (biotic) and non-living (abiotic) things—such as air, water, soil, plants, and animals—that surround an organism. <\/span><\/p>",
+            "is_visible": true,
+            "show_title": true,
+            "show_desc": true,
+            "show_bullets": true,
+            "show_narration": true,
+            "show_title_narration": false,
+            "show_bullets_narration": true,
+            "bg_color": "#1d1e20",
+            "text": "<p><strong style=\"color: rgb(255, 255, 255);\">Health: <\/strong><span style=\"color: rgb(255, 255, 255);\">‘Health is a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity’<\/span><\/p><p><strong style=\"color: rgb(255, 255, 255);\">Safety:<\/strong><span style=\"color: rgb(255, 255, 255);\"> Safety is the state of being protected from harm, or other danger. Safety can also refer to the control of recognized hazards in order to achieve an acceptable level of risk. Or<\/span><\/p><p><span style=\"color: rgb(255, 255, 255);\">Safety is a control of recognized hazards to attain an acceptable level of risk.<\/span><\/p><p><strong style=\"color: rgb(255, 255, 255);\">Environment:<\/strong><span style=\"color: rgb(255, 255, 255);\"> the sum total of all living (biotic) and non-living (abiotic) things—such as air, water, soil, plants, and animals—that surround an organism. <\/span><\/p>"
+        }
+    ],
+    "created_at": "2026-04-21 10:05:33",
+    "updated_at": "2026-04-21 10:05:33"
+}

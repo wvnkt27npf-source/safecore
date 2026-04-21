@@ -1,0 +1,9 @@
+id,timestamp,user_id,user_name,role,action,description,entity_type,entity_id,ip_address
+6898362beb04,"2026-04-10 05:09:41",admin_user,Admin,admin,course_updated,"Course updated: Industrial Safety Management",course,c1,122.176.218.41
+0c71aba43556,"2026-04-10 07:11:41",,System,system,register,"New student registered: Vipul Chand Yadav (vy3605780@gmail.com)",user,,152.58.153.65
+6aa631ded497,"2026-04-10 07:21:47",admin_user,Admin,admin,course_updated,"Course updated: Diploma in Industrial Safety Management",course,c1,152.58.153.65
+c77f0452fa12,"2026-04-10 07:26:18",admin_user,Admin,admin,coupon_created,"Coupon created: SAVE5 (5000% off)",coupon,1db8e86c,152.58.153.65
+d8ec06737ab4,"2026-04-10 07:28:54",admin_user,Admin,admin,course_updated,"Course updated: Diploma in Industrial Safety Management",course,c1,122.176.218.41
+8f8a9a217117,"2026-04-10 07:59:15",,System,system,register,"New student registered: Ajeet Yadav (yadavajeet79750@gmail.com)",user,,152.58.153.65
+49f7e01e2177,"2026-04-11 16:03:15",admin_user,Admin,admin,course_updated,"Course updated: Diploma in Industrial Safety Management",course,c1,152.58.153.143
+16cb6cb0daa8,"2026-04-11 16:06:28",admin_user,Admin,admin,course_updated,"Course updated: Diploma in Industrial Safety Management",course,c1,152.58.153.143

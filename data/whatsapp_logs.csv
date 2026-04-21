@@ -1,0 +1,4 @@
+id,recipient,template_id,message,status,error_message,sent_at,created_at
+88d0c89f,+919351545935,,"Hello from SafeCore Safety Academy! This is a test message.",logged,,"2026-02-28 10:29:24","2026-02-28 10:29:24"
+279fda33,+919351545935,,"Hello from SafeCore Safety Academy! This is a test message.",sent,,"2026-02-28 10:30:04","2026-02-28 10:30:04"
+f28be942,918756895567,,"Hello from SafeCore Safety Academy! This is a test message.",failed,"Your instance has been Stopped due to non-payment. you can activate this instance by extending your subscription. Payment information updates every 5 minutes.","2026-04-11 14:20:06","2026-04-11 14:20:06"

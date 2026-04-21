@@ -1,0 +1,7 @@
+id,title,description,icon,color,is_active,sort_order,document_url,created_at
+acc1,"MCA Approved","Approved by Govt. of India Ministry of Corporate affairs",fa-hands-holding-child,#1a237e,true,1,/uploads/accreditations/610c9824.pdf,"2024-01-01 10:00:00"
+acc2,"ISO 9001:2015","International Quality Management Standard Certified",fa-globe,#0d47a1,true,2,/uploads/accreditations/b97da0ef.pdf,"2024-01-01 10:00:00"
+acc3,"NSDC Partner","National Skill Development Corporation Partner",fa-handshake,#2e7d32,false,3,/uploads/accreditations/c56452d4.pdf,"2024-01-01 10:00:00"
+acc4,"DGFASLI Recognized","Directorate General Factory Advice Service &amp; Labour Institutes",fa-industry,#c62828,false,4,,"2024-01-01 10:00:00"
+acc5,"NEBOSH Accredited","National Examination Board in Occupational Safety &amp; Health",fa-shield-alt,#e65100,false,5,,"2024-01-01 10:00:00"
+acc6,"IOSH Approved","Institution of Occupational Safety and Health Approved",fa-check-double,#00695c,false,6,,"2024-01-01 10:00:00"

@@ -1,0 +1,4 @@
+id,email,otp,purpose,expires_at,is_used,created_at
+3d00e458,rahulhaled1545@gmail.com,591776,password_reset,"2026-04-21 08:53:32",false,"2026-04-21 08:43:32"
+ef59c280,rahulhaled1545@gmail.com,807963,password_reset,"2026-04-21 09:05:31",true,"2026-04-21 08:55:31"
+68a58807,rahulhaled1545@gmail.com,996894,password_reset,"2026-04-21 11:03:46",true,"2026-04-21 10:53:46"

@@ -1,0 +1,27 @@
+{
+    "type": "video_builder",
+    "slides": [
+        {
+            "slide": 1,
+            "title": "Introduction to Fire Safety",
+            "description": "Fire safety is the set of practices intended to reduce the destruction caused by fire. Fire safety measures include those that are intended to prevent ignition of an uncontrolled fire and those that are used to limit the development and effects of fire after it starts.",
+            "is_visible": true,
+            "show_title": true,
+            "show_desc": true,
+            "show_bullets": true,
+            "show_narration": true,
+            "show_title_narration": true,
+            "show_bullets_narration": true,
+            "bg_color": "#219c87",
+            "bullets": [
+                "Definition: A set of practices designed to minimize destruction caused by fire.",
+                "Prevention: Implementing measures to stop the ignition of uncontrolled fires.",
+                "Mitigation: Strategies to limit the spread and impact of a fire once it has started.",
+                "Goal: Protecting lives and property through proactive safety standards."
+            ],
+            "text": "Introduction to Fire Safety\nDefinition: A set of practices designed to minimize destruction caused by fire.. Prevention: Implementing measures to stop the ignition of uncontrolled fires.. Mitigation: Strategies to limit the spread and impact of a fire once it has started.. Goal: Protecting lives and property through proactive safety standards."
+        }
+    ],
+    "created_at": "2026-04-08 11:47:58",
+    "updated_at": "2026-04-08 11:47:58"
+}
